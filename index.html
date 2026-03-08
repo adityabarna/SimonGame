@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Simon Memory Game</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h1>Simon Game</h1>
+
+<div id="controls">
+<label for="strict-mode">Strict Mode</label>
+<input type="checkbox" id="strict-mode">
+</div>
+
+<div id="simon-board">
+
+<button class="simon-btn top-left" data-color="1" disabled></button>
+<button class="simon-btn top-right" data-color="2" disabled></button>
+<button class="simon-btn bottom-left" data-color="3" disabled></button>
+<button class="simon-btn bottom-right" data-color="4" disabled></button>
+
+</div>
+
+<div id="level">
+Level : <span class="level-count">-</span>
+</div>
+
+<button id="power-btn">Start</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
